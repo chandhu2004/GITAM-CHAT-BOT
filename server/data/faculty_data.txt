@@ -1,0 +1,1199 @@
+1. Dr. Faculty Member 1
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty1@gitam.edu
+   Contact    : 9622688243
+
+2. Dr. Faculty Member 2
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty2@gitam.edu
+   Contact    : 9753623987
+
+3. Dr. Faculty Member 3
+   Department : Information Technology
+   Designation: Associate Professor
+   Email      : faculty3@gitam.edu
+   Contact    : 9552475679
+
+4. Dr. Faculty Member 4
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty4@gitam.edu
+   Contact    : 9553329179
+
+5. Dr. Faculty Member 5
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty5@gitam.edu
+   Contact    : 9712200920
+
+6. Dr. Faculty Member 6
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty6@gitam.edu
+   Contact    : 9559154472
+
+7. Dr. Faculty Member 7
+   Department : Humanities & Sciences
+   Designation: Assistant Professor
+   Email      : faculty7@gitam.edu
+   Contact    : 9159810430
+
+8. Dr. Faculty Member 8
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty8@gitam.edu
+   Contact    : 9300620963
+
+9. Dr. Faculty Member 9
+   Department : Mechanical Engineering
+   Designation: Professor
+   Email      : faculty9@gitam.edu
+   Contact    : 9118541655
+
+10. Dr. Faculty Member 10
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty10@gitam.edu
+   Contact    : 9490654210
+
+11. Dr. Faculty Member 11
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty11@gitam.edu
+   Contact    : 9518456103
+
+12. Dr. Faculty Member 12
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty12@gitam.edu
+   Contact    : 9607535928
+
+13. Dr. Faculty Member 13
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty13@gitam.edu
+   Contact    : 9524233948
+
+14. Dr. Faculty Member 14
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty14@gitam.edu
+   Contact    : 9082280457
+
+15. Dr. Faculty Member 15
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty15@gitam.edu
+   Contact    : 9140412928
+
+16. Dr. Faculty Member 16
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty16@gitam.edu
+   Contact    : 9511899975
+
+17. Dr. Faculty Member 17
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty17@gitam.edu
+   Contact    : 9795470635
+
+18. Dr. Faculty Member 18
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty18@gitam.edu
+   Contact    : 9214868576
+
+19. Dr. Faculty Member 19
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty19@gitam.edu
+   Contact    : 9546466946
+
+20. Dr. Faculty Member 20
+   Department : Management Studies
+   Designation: Associate Professor
+   Email      : faculty20@gitam.edu
+   Contact    : 9444895675
+
+21. Dr. Faculty Member 21
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty21@gitam.edu
+   Contact    : 9092288788
+
+22. Dr. Faculty Member 22
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty22@gitam.edu
+   Contact    : 9413223434
+
+23. Dr. Faculty Member 23
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty23@gitam.edu
+   Contact    : 9508715716
+
+24. Dr. Faculty Member 24
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty24@gitam.edu
+   Contact    : 9335011442
+
+25. Dr. Faculty Member 25
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty25@gitam.edu
+   Contact    : 9812251384
+
+26. Dr. Faculty Member 26
+   Department : Biotechnology
+   Designation: Professor
+   Email      : faculty26@gitam.edu
+   Contact    : 9998074502
+
+27. Dr. Faculty Member 27
+   Department : Information Technology
+   Designation: Professor
+   Email      : faculty27@gitam.edu
+   Contact    : 9686487698
+
+28. Dr. Faculty Member 28
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty28@gitam.edu
+   Contact    : 9793400629
+
+29. Dr. Faculty Member 29
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty29@gitam.edu
+   Contact    : 9405958056
+
+30. Dr. Faculty Member 30
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty30@gitam.edu
+   Contact    : 9517817159
+
+31. Dr. Faculty Member 31
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty31@gitam.edu
+   Contact    : 9336114470
+
+32. Dr. Faculty Member 32
+   Department : Civil Engineering
+   Designation: Assistant Professor
+   Email      : faculty32@gitam.edu
+   Contact    : 9200541804
+
+33. Dr. Faculty Member 33
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty33@gitam.edu
+   Contact    : 9465693015
+
+34. Dr. Faculty Member 34
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty34@gitam.edu
+   Contact    : 9196186076
+
+35. Dr. Faculty Member 35
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty35@gitam.edu
+   Contact    : 9406150324
+
+36. Dr. Faculty Member 36
+   Department : Civil Engineering
+   Designation: Assistant Professor
+   Email      : faculty36@gitam.edu
+   Contact    : 9391541676
+
+37. Dr. Faculty Member 37
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty37@gitam.edu
+   Contact    : 9186406413
+
+38. Dr. Faculty Member 38
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty38@gitam.edu
+   Contact    : 9003815722
+
+39. Dr. Faculty Member 39
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty39@gitam.edu
+   Contact    : 9668650329
+
+40. Dr. Faculty Member 40
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty40@gitam.edu
+   Contact    : 9031020093
+
+41. Dr. Faculty Member 41
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty41@gitam.edu
+   Contact    : 9606981166
+
+42. Dr. Faculty Member 42
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty42@gitam.edu
+   Contact    : 9342179215
+
+43. Dr. Faculty Member 43
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty43@gitam.edu
+   Contact    : 9086950040
+
+44. Dr. Faculty Member 44
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty44@gitam.edu
+   Contact    : 9708749604
+
+45. Dr. Faculty Member 45
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty45@gitam.edu
+   Contact    : 9387773145
+
+46. Dr. Faculty Member 46
+   Department : Humanities & Sciences
+   Designation: Professor
+   Email      : faculty46@gitam.edu
+   Contact    : 9608112821
+
+47. Dr. Faculty Member 47
+   Department : Management Studies
+   Designation: Associate Professor
+   Email      : faculty47@gitam.edu
+   Contact    : 9650997920
+
+48. Dr. Faculty Member 48
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty48@gitam.edu
+   Contact    : 9488722110
+
+49. Dr. Faculty Member 49
+   Department : Artificial Intelligence & Data Science
+   Designation: Professor
+   Email      : faculty49@gitam.edu
+   Contact    : 9517204444
+
+50. Dr. Faculty Member 50
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty50@gitam.edu
+   Contact    : 9828841883
+
+51. Dr. Faculty Member 51
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty51@gitam.edu
+   Contact    : 9992056969
+
+52. Dr. Faculty Member 52
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty52@gitam.edu
+   Contact    : 9066186113
+
+53. Dr. Faculty Member 53
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty53@gitam.edu
+   Contact    : 9614112938
+
+54. Dr. Faculty Member 54
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty54@gitam.edu
+   Contact    : 9688779817
+
+55. Dr. Faculty Member 55
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty55@gitam.edu
+   Contact    : 9446886576
+
+56. Dr. Faculty Member 56
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty56@gitam.edu
+   Contact    : 9532881194
+
+57. Dr. Faculty Member 57
+   Department : Artificial Intelligence & Data Science
+   Designation: Assistant Professor
+   Email      : faculty57@gitam.edu
+   Contact    : 9719784067
+
+58. Dr. Faculty Member 58
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty58@gitam.edu
+   Contact    : 9164084269
+
+59. Dr. Faculty Member 59
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty59@gitam.edu
+   Contact    : 9371215209
+
+60. Dr. Faculty Member 60
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty60@gitam.edu
+   Contact    : 9274206981
+
+61. Dr. Faculty Member 61
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty61@gitam.edu
+   Contact    : 9289265663
+
+62. Dr. Faculty Member 62
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty62@gitam.edu
+   Contact    : 9230710739
+
+63. Dr. Faculty Member 63
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty63@gitam.edu
+   Contact    : 9729423516
+
+64. Dr. Faculty Member 64
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty64@gitam.edu
+   Contact    : 9726126763
+
+65. Dr. Faculty Member 65
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty65@gitam.edu
+   Contact    : 9479373392
+
+66. Dr. Faculty Member 66
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty66@gitam.edu
+   Contact    : 9332909200
+
+67. Dr. Faculty Member 67
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty67@gitam.edu
+   Contact    : 9711693218
+
+68. Dr. Faculty Member 68
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty68@gitam.edu
+   Contact    : 9759835365
+
+69. Dr. Faculty Member 69
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty69@gitam.edu
+   Contact    : 9017274961
+
+70. Dr. Faculty Member 70
+   Department : Biotechnology
+   Designation: Professor
+   Email      : faculty70@gitam.edu
+   Contact    : 9627713406
+
+71. Dr. Faculty Member 71
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty71@gitam.edu
+   Contact    : 9423530588
+
+72. Dr. Faculty Member 72
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty72@gitam.edu
+   Contact    : 9813128723
+
+73. Dr. Faculty Member 73
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty73@gitam.edu
+   Contact    : 9314078013
+
+74. Dr. Faculty Member 74
+   Department : Mechanical Engineering
+   Designation: Professor
+   Email      : faculty74@gitam.edu
+   Contact    : 9207058120
+
+75. Dr. Faculty Member 75
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty75@gitam.edu
+   Contact    : 9735438724
+
+76. Dr. Faculty Member 76
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty76@gitam.edu
+   Contact    : 9229115832
+
+77. Dr. Faculty Member 77
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty77@gitam.edu
+   Contact    : 9152687287
+
+78. Dr. Faculty Member 78
+   Department : Biotechnology
+   Designation: Assistant Professor
+   Email      : faculty78@gitam.edu
+   Contact    : 9695108677
+
+79. Dr. Faculty Member 79
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty79@gitam.edu
+   Contact    : 9899595816
+
+80. Dr. Faculty Member 80
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty80@gitam.edu
+   Contact    : 9726558388
+
+81. Dr. Faculty Member 81
+   Department : Information Technology
+   Designation: Professor
+   Email      : faculty81@gitam.edu
+   Contact    : 9965121761
+
+82. Dr. Faculty Member 82
+   Department : Humanities & Sciences
+   Designation: Associate Professor
+   Email      : faculty82@gitam.edu
+   Contact    : 9213052284
+
+83. Dr. Faculty Member 83
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty83@gitam.edu
+   Contact    : 9956076218
+
+84. Dr. Faculty Member 84
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty84@gitam.edu
+   Contact    : 9876773157
+
+85. Dr. Faculty Member 85
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty85@gitam.edu
+   Contact    : 9671322589
+
+86. Dr. Faculty Member 86
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty86@gitam.edu
+   Contact    : 9202394782
+
+87. Dr. Faculty Member 87
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty87@gitam.edu
+   Contact    : 9346101745
+
+88. Dr. Faculty Member 88
+   Department : Humanities & Sciences
+   Designation: Assistant Professor
+   Email      : faculty88@gitam.edu
+   Contact    : 9165729235
+
+89. Dr. Faculty Member 89
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty89@gitam.edu
+   Contact    : 9387754810
+
+90. Dr. Faculty Member 90
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty90@gitam.edu
+   Contact    : 9218828475
+
+91. Dr. Faculty Member 91
+   Department : Biotechnology
+   Designation: Assistant Professor
+   Email      : faculty91@gitam.edu
+   Contact    : 9605029070
+
+92. Dr. Faculty Member 92
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty92@gitam.edu
+   Contact    : 9505044732
+
+93. Dr. Faculty Member 93
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty93@gitam.edu
+   Contact    : 9188373226
+
+94. Dr. Faculty Member 94
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty94@gitam.edu
+   Contact    : 9663716561
+
+95. Dr. Faculty Member 95
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty95@gitam.edu
+   Contact    : 9733478651
+
+96. Dr. Faculty Member 96
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty96@gitam.edu
+   Contact    : 9060971404
+
+97. Dr. Faculty Member 97
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty97@gitam.edu
+   Contact    : 9032293787
+
+98. Dr. Faculty Member 98
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty98@gitam.edu
+   Contact    : 9036865680
+
+99. Dr. Faculty Member 99
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty99@gitam.edu
+   Contact    : 9147564887
+
+100. Dr. Faculty Member 100
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty100@gitam.edu
+   Contact    : 9235447518
+
+101. Dr. Faculty Member 101
+   Department : Humanities & Sciences
+   Designation: Associate Professor
+   Email      : faculty101@gitam.edu
+   Contact    : 9567662577
+
+102. Dr. Faculty Member 102
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty102@gitam.edu
+   Contact    : 9645750693
+
+103. Dr. Faculty Member 103
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty103@gitam.edu
+   Contact    : 9142054582
+
+104. Dr. Faculty Member 104
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty104@gitam.edu
+   Contact    : 9551804440
+
+105. Dr. Faculty Member 105
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty105@gitam.edu
+   Contact    : 9940830816
+
+106. Dr. Faculty Member 106
+   Department : Information Technology
+   Designation: Associate Professor
+   Email      : faculty106@gitam.edu
+   Contact    : 9096326674
+
+107. Dr. Faculty Member 107
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty107@gitam.edu
+   Contact    : 9600143786
+
+108. Dr. Faculty Member 108
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty108@gitam.edu
+   Contact    : 9580486742
+
+109. Dr. Faculty Member 109
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty109@gitam.edu
+   Contact    : 9880719446
+
+110. Dr. Faculty Member 110
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty110@gitam.edu
+   Contact    : 9508305295
+
+111. Dr. Faculty Member 111
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty111@gitam.edu
+   Contact    : 9057784671
+
+112. Dr. Faculty Member 112
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty112@gitam.edu
+   Contact    : 9615717855
+
+113. Dr. Faculty Member 113
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty113@gitam.edu
+   Contact    : 9875146990
+
+114. Dr. Faculty Member 114
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty114@gitam.edu
+   Contact    : 9620340040
+
+115. Dr. Faculty Member 115
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty115@gitam.edu
+   Contact    : 9983110180
+
+116. Dr. Faculty Member 116
+   Department : Management Studies
+   Designation: Associate Professor
+   Email      : faculty116@gitam.edu
+   Contact    : 9717207814
+
+117. Dr. Faculty Member 117
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty117@gitam.edu
+   Contact    : 9069289330
+
+118. Dr. Faculty Member 118
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty118@gitam.edu
+   Contact    : 9384808211
+
+119. Dr. Faculty Member 119
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty119@gitam.edu
+   Contact    : 9618530013
+
+120. Dr. Faculty Member 120
+   Department : Mechanical Engineering
+   Designation: Professor
+   Email      : faculty120@gitam.edu
+   Contact    : 9612809193
+
+121. Dr. Faculty Member 121
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty121@gitam.edu
+   Contact    : 9181972951
+
+122. Dr. Faculty Member 122
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty122@gitam.edu
+   Contact    : 9325913936
+
+123. Dr. Faculty Member 123
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty123@gitam.edu
+   Contact    : 9329758745
+
+124. Dr. Faculty Member 124
+   Department : Artificial Intelligence & Data Science
+   Designation: Assistant Professor
+   Email      : faculty124@gitam.edu
+   Contact    : 9159968880
+
+125. Dr. Faculty Member 125
+   Department : Humanities & Sciences
+   Designation: Assistant Professor
+   Email      : faculty125@gitam.edu
+   Contact    : 9981434687
+
+126. Dr. Faculty Member 126
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty126@gitam.edu
+   Contact    : 9860280427
+
+127. Dr. Faculty Member 127
+   Department : Biotechnology
+   Designation: Assistant Professor
+   Email      : faculty127@gitam.edu
+   Contact    : 9628416770
+
+128. Dr. Faculty Member 128
+   Department : Information Technology
+   Designation: Associate Professor
+   Email      : faculty128@gitam.edu
+   Contact    : 9804901479
+
+129. Dr. Faculty Member 129
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty129@gitam.edu
+   Contact    : 9745580686
+
+130. Dr. Faculty Member 130
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty130@gitam.edu
+   Contact    : 9143722576
+
+131. Dr. Faculty Member 131
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty131@gitam.edu
+   Contact    : 9316389143
+
+132. Dr. Faculty Member 132
+   Department : Information Technology
+   Designation: Associate Professor
+   Email      : faculty132@gitam.edu
+   Contact    : 9491327021
+
+133. Dr. Faculty Member 133
+   Department : Information Technology
+   Designation: Assistant Professor
+   Email      : faculty133@gitam.edu
+   Contact    : 9854756382
+
+134. Dr. Faculty Member 134
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty134@gitam.edu
+   Contact    : 9350664009
+
+135. Dr. Faculty Member 135
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty135@gitam.edu
+   Contact    : 9123860177
+
+136. Dr. Faculty Member 136
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty136@gitam.edu
+   Contact    : 9006608989
+
+137. Dr. Faculty Member 137
+   Department : Artificial Intelligence & Data Science
+   Designation: Professor
+   Email      : faculty137@gitam.edu
+   Contact    : 9831315059
+
+138. Dr. Faculty Member 138
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty138@gitam.edu
+   Contact    : 9812402289
+
+139. Dr. Faculty Member 139
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty139@gitam.edu
+   Contact    : 9503631093
+
+140. Dr. Faculty Member 140
+   Department : Information Technology
+   Designation: Professor
+   Email      : faculty140@gitam.edu
+   Contact    : 9893063221
+
+141. Dr. Faculty Member 141
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty141@gitam.edu
+   Contact    : 9346610124
+
+142. Dr. Faculty Member 142
+   Department : Electronics & Communication Engineering
+   Designation: Professor
+   Email      : faculty142@gitam.edu
+   Contact    : 9025227424
+
+143. Dr. Faculty Member 143
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty143@gitam.edu
+   Contact    : 9306454353
+
+144. Dr. Faculty Member 144
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty144@gitam.edu
+   Contact    : 9418546734
+
+145. Dr. Faculty Member 145
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty145@gitam.edu
+   Contact    : 9180206826
+
+146. Dr. Faculty Member 146
+   Department : Biotechnology
+   Designation: Assistant Professor
+   Email      : faculty146@gitam.edu
+   Contact    : 9902259052
+
+147. Dr. Faculty Member 147
+   Department : Computer Science & Engineering
+   Designation: Assistant Professor
+   Email      : faculty147@gitam.edu
+   Contact    : 9459207628
+
+148. Dr. Faculty Member 148
+   Department : Humanities & Sciences
+   Designation: Professor
+   Email      : faculty148@gitam.edu
+   Contact    : 9386973957
+
+149. Dr. Faculty Member 149
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty149@gitam.edu
+   Contact    : 9969662898
+
+150. Dr. Faculty Member 150
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty150@gitam.edu
+   Contact    : 9031759991
+
+151. Dr. Faculty Member 151
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty151@gitam.edu
+   Contact    : 9915844953
+
+152. Dr. Faculty Member 152
+   Department : Management Studies
+   Designation: Assistant Professor
+   Email      : faculty152@gitam.edu
+   Contact    : 9585860860
+
+153. Dr. Faculty Member 153
+   Department : Biotechnology
+   Designation: Associate Professor
+   Email      : faculty153@gitam.edu
+   Contact    : 9827234486
+
+154. Dr. Faculty Member 154
+   Department : Information Technology
+   Designation: Professor
+   Email      : faculty154@gitam.edu
+   Contact    : 9781056444
+
+155. Dr. Faculty Member 155
+   Department : Management Studies
+   Designation: Professor
+   Email      : faculty155@gitam.edu
+   Contact    : 9977128396
+
+156. Dr. Faculty Member 156
+   Department : Information Technology
+   Designation: Professor
+   Email      : faculty156@gitam.edu
+   Contact    : 9257939969
+
+157. Dr. Faculty Member 157
+   Department : Electrical Engineering
+   Designation: Professor
+   Email      : faculty157@gitam.edu
+   Contact    : 9628114141
+
+158. Dr. Faculty Member 158
+   Department : Mechanical Engineering
+   Designation: Associate Professor
+   Email      : faculty158@gitam.edu
+   Contact    : 9011646704
+
+159. Dr. Faculty Member 159
+   Department : Humanities & Sciences
+   Designation: Professor
+   Email      : faculty159@gitam.edu
+   Contact    : 9048161274
+
+160. Dr. Faculty Member 160
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty160@gitam.edu
+   Contact    : 9101739110
+
+161. Dr. Faculty Member 161
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty161@gitam.edu
+   Contact    : 9849057258
+
+162. Dr. Faculty Member 162
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty162@gitam.edu
+   Contact    : 9394088855
+
+163. Dr. Faculty Member 163
+   Department : Mechanical Engineering
+   Designation: Professor
+   Email      : faculty163@gitam.edu
+   Contact    : 9346063273
+
+164. Dr. Faculty Member 164
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty164@gitam.edu
+   Contact    : 9779421092
+
+165. Dr. Faculty Member 165
+   Department : Humanities & Sciences
+   Designation: Associate Professor
+   Email      : faculty165@gitam.edu
+   Contact    : 9432784674
+
+166. Dr. Faculty Member 166
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty166@gitam.edu
+   Contact    : 9363475884
+
+167. Dr. Faculty Member 167
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty167@gitam.edu
+   Contact    : 9011926832
+
+168. Dr. Faculty Member 168
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty168@gitam.edu
+   Contact    : 9184653158
+
+169. Dr. Faculty Member 169
+   Department : Civil Engineering
+   Designation: Professor
+   Email      : faculty169@gitam.edu
+   Contact    : 9697451323
+
+170. Dr. Faculty Member 170
+   Department : Civil Engineering
+   Designation: Assistant Professor
+   Email      : faculty170@gitam.edu
+   Contact    : 9356445842
+
+171. Dr. Faculty Member 171
+   Department : Artificial Intelligence & Data Science
+   Designation: Assistant Professor
+   Email      : faculty171@gitam.edu
+   Contact    : 9541159705
+
+172. Dr. Faculty Member 172
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty172@gitam.edu
+   Contact    : 9650500899
+
+173. Dr. Faculty Member 173
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty173@gitam.edu
+   Contact    : 9558020040
+
+174. Dr. Faculty Member 174
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty174@gitam.edu
+   Contact    : 9379862821
+
+175. Dr. Faculty Member 175
+   Department : Computer Science & Engineering
+   Designation: Associate Professor
+   Email      : faculty175@gitam.edu
+   Contact    : 9731153594
+
+176. Dr. Faculty Member 176
+   Department : Life Sciences
+   Designation: Professor
+   Email      : faculty176@gitam.edu
+   Contact    : 9635896490
+
+177. Dr. Faculty Member 177
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty177@gitam.edu
+   Contact    : 9607882950
+
+178. Dr. Faculty Member 178
+   Department : Computer Science & Engineering
+   Designation: Assistant Professor
+   Email      : faculty178@gitam.edu
+   Contact    : 9852592552
+
+179. Dr. Faculty Member 179
+   Department : Humanities & Sciences
+   Designation: Professor
+   Email      : faculty179@gitam.edu
+   Contact    : 9507124249
+
+180. Dr. Faculty Member 180
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty180@gitam.edu
+   Contact    : 9923082002
+
+181. Dr. Faculty Member 181
+   Department : Electronics & Communication Engineering
+   Designation: Associate Professor
+   Email      : faculty181@gitam.edu
+   Contact    : 9733660220
+
+182. Dr. Faculty Member 182
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty182@gitam.edu
+   Contact    : 9549504838
+
+183. Dr. Faculty Member 183
+   Department : Mechanical Engineering
+   Designation: Assistant Professor
+   Email      : faculty183@gitam.edu
+   Contact    : 9798987564
+
+184. Dr. Faculty Member 184
+   Department : Civil Engineering
+   Designation: Associate Professor
+   Email      : faculty184@gitam.edu
+   Contact    : 9421730865
+
+185. Dr. Faculty Member 185
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty185@gitam.edu
+   Contact    : 9043223050
+
+186. Dr. Faculty Member 186
+   Department : Electrical Engineering
+   Designation: Assistant Professor
+   Email      : faculty186@gitam.edu
+   Contact    : 9090955988
+
+187. Dr. Faculty Member 187
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty187@gitam.edu
+   Contact    : 9771430997
+
+188. Dr. Faculty Member 188
+   Department : Humanities & Sciences
+   Designation: Associate Professor
+   Email      : faculty188@gitam.edu
+   Contact    : 9811590910
+
+189. Dr. Faculty Member 189
+   Department : Life Sciences
+   Designation: Assistant Professor
+   Email      : faculty189@gitam.edu
+   Contact    : 9077065543
+
+190. Dr. Faculty Member 190
+   Department : Computer Science & Engineering
+   Designation: Assistant Professor
+   Email      : faculty190@gitam.edu
+   Contact    : 9137144038
+
+191. Dr. Faculty Member 191
+   Department : Humanities & Sciences
+   Designation: Professor
+   Email      : faculty191@gitam.edu
+   Contact    : 9900658900
+
+192. Dr. Faculty Member 192
+   Department : Life Sciences
+   Designation: Associate Professor
+   Email      : faculty192@gitam.edu
+   Contact    : 9484268029
+
+193. Dr. Faculty Member 193
+   Department : Information Technology
+   Designation: Associate Professor
+   Email      : faculty193@gitam.edu
+   Contact    : 9495471016
+
+194. Dr. Faculty Member 194
+   Department : Electrical Engineering
+   Designation: Associate Professor
+   Email      : faculty194@gitam.edu
+   Contact    : 9773256223
+
+195. Dr. Faculty Member 195
+   Department : Artificial Intelligence & Data Science
+   Designation: Associate Professor
+   Email      : faculty195@gitam.edu
+   Contact    : 9933704483
+
+196. Dr. Faculty Member 196
+   Department : Computer Science & Engineering
+   Designation: Assistant Professor
+   Email      : faculty196@gitam.edu
+   Contact    : 9862078919
+
+197. Dr. Faculty Member 197
+   Department : Electronics & Communication Engineering
+   Designation: Assistant Professor
+   Email      : faculty197@gitam.edu
+   Contact    : 9535078199
+
+198. Dr. Faculty Member 198
+   Department : Civil Engineering
+   Designation: Assistant Professor
+   Email      : faculty198@gitam.edu
+   Contact    : 9184482762
+
+199. Dr. Faculty Member 199
+   Department : Mechanical Engineering
+   Designation: Assistant Professor
+   Email      : faculty199@gitam.edu
+   Contact    : 9232687860
+
+200. Dr. Faculty Member 200
+   Department : Computer Science & Engineering
+   Designation: Professor
+   Email      : faculty200@gitam.edu
+   Contact    : 9251766200

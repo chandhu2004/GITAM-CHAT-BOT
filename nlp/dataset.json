@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is the exam schedule?",
+        "answer": "The semester exams start on May 15th. Detailed schedule is on the college portal."
+    },
+    {
+        "question": "How do I apply for leave?",
+        "answer": "You can apply for leave through the student portal under the 'Requests' tab."
+    },
+    {
+        "question": "Where is the administrative office?",
+        "answer": "The administrative office is located in Block A, Ground Floor."
+    },
+    {
+        "question": "What are the library hours?",
+        "answer": "The library is open from 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 5:00 PM on Saturdays."
+    },
+    {
+        "question": "Is there a guest house?",
+        "answer": "Yes, the university has a guest house. Please contact administration for booking."
+    }
+]
